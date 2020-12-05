@@ -1,0 +1,2 @@
+((*= Welcome to the Doubly-Linked-List wiki!*))
+* A doubly linked list is different form a singly linked list in a way that each node has an extra pointer that points to the previous node , together with the next pointer and data similar to the singly linked list.
